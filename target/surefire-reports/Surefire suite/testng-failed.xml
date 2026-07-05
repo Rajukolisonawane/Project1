@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="1" name="Failed suite [Surefire suite]" verbose="0">
+  <test thread-count="1" name="Surefire test(failed)" verbose="0">
+    <classes>
+      <class name="rktest.Test1_LoginToAmezone">
+        <methods>
+          <include name="launchBrowser"/>
+          <include name="login"/>
+          <include name="quitBrowser"/>
+        </methods>
+      </class> <!-- rktest.Test1_LoginToAmezone -->
+      <class name="rktest.Test3_LoginToSearch">
+        <methods>
+          <include name="launchBrowser"/>
+          <include name="login"/>
+          <include name="quitBrowser"/>
+        </methods>
+      </class> <!-- rktest.Test3_LoginToSearch -->
+      <class name="rktest.Test2_LoginToLogout">
+        <methods>
+          <include name="launchBrowser"/>
+          <include name="login"/>
+          <include name="quitBrowser"/>
+        </methods>
+      </class> <!-- rktest.Test2_LoginToLogout -->
+    </classes>
+  </test> <!-- Surefire test(failed) -->
+</suite> <!-- Failed suite [Surefire suite] -->
